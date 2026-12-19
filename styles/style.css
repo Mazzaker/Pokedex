@@ -5,6 +5,7 @@
 
 
 header{
+    position: fixed;
     width: 100%;
     height: 100px;
     background-color: rgb(81, 112, 196);
@@ -35,7 +36,8 @@ header{
     color: aliceblue;
     width: 100%;
     min-height: 100dvh;
-    padding: 50px max(50px, calc((100% - 1440px) / 2));
+    padding-block: 100px;
+    padding: 150px max(50px, calc((100% - 1440px) / 2));
 
     display: flex;
     flex-direction: row;
@@ -46,7 +48,7 @@ header{
 }
 
 #pokeContainer{
-    width: calc((100% - (20px*2))/3);
+    width: calc((100% - (20px*2))/7);
     max-width: calc((1440 - (20px*2))/3);
     border: 2px solid black;
 
@@ -72,3 +74,17 @@ header{
     height: 80px;
     object-fit: cover;
 }
+
+.pokeType{
+    padding: 3px 10px;
+    border-radius: 40px;
+    color: white;
+    text-align: center;
+}
+
+.pokeTypes {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+

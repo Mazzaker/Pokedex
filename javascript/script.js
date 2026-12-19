@@ -22,19 +22,21 @@ function htmlTemplate(i){
             <p> 
                 Name: ${pokeArray[i].name}
             </p>
-            <p> 
-                Type: ${listTypes(i)}
-            </p>
+            <div class="pokeTypes">
+                ${listTypes(i)}
+            </div>
         </div>
     `
 }
 
-function listTypes(i){
-    let types = []
+function listTypes(i) {
+    let types = "";
 
-    for(let j=0; j<pokeArray[i].types.length; j++)
-        types.push(pokeArray[i].types[j].type.name)
+    for (let j = 0; j < pokeArray[i].types.length; j++) {
+        let type = pokeArray[i].types[j].type.name;
 
-    return types
+        types += `<span class="pokeType ${type}">${type}</span>`;
+    }
+
+    return types;
 }
-
